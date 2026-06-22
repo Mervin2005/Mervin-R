@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mervin R | Electronics & Communication Engineer</title>
+    <meta name="description"
+        content="Portfolio of Mervin R — Final Year ECE Student aspiring to excel as an Electronics & Communication Engineer. Specialist in VLSI Design, Digital Electronics, FPGA, Embedded Systems, and IoT.">
+    <meta name="keywords"
+        content="VLSI Design, FPGA, Digital Electronics, ECE, Embedded Systems, IoT, ESP32, Signal Processing">
+    <meta name="author" content="Mervin R">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor Removed -->
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-text fold-text">
+                <span class="fold-word" style="--delay: 0s">Welcome</span>
+                <span class="fold-word" style="--delay: 0.15s">to</span>
+                <span class="fold-word" style="--delay: 0.3s">my</span>
+                <span class="fold-word" style="--delay: 0.45s">portfolio</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Canvas for Chip Pattern -->
+    <canvas id="chip-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo" data-nav="home">
+                <span class="logo-bracket">&lt;</span>MR<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+                <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+                <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main id="main-content">
+
+        <!-- ============ HOME SECTION ============ -->
+        <section id="home" class="section hero-section active-section">
+            <div class="hero-container">
+                <div class="hero-left">
+                    <div class="hero-badge reveal">
+                        <span class="badge-dot"></span>
+                        Available for Internships &amp; Full-Time Roles
+                    </div>
+                    <p class="hero-greeting reveal">Hello, I'm</p>
+                    <h1 class="hero-name reveal">Mervin R<span class="name-dot">.</span></h1>
+                    <h2 class="hero-title reveal">
+                        Final Year Student
+                        <br>B.E. <span class="glow-keyword" data-keyword="ECE">Electronics &amp; Communication
+                            Engineering</span>
+                    </h2>
+                    <p class="hero-desc reveal">
+                        Passionate about <span class="glow-keyword" data-keyword="Digital Electronics">Digital
+                            Electronics</span>,
+                        <span class="glow-keyword" data-keyword="VLSI Design">VLSI Design</span>,
+                        <span class="glow-keyword" data-keyword="Embedded Systems">Embedded Systems</span>,
+                        and <span class="glow-keyword" data-keyword="PCB Design">PCB Design</span>.
+                        Building the next generation of semiconductor solutions.
+                    </p>
+                    <div class="hero-actions reveal">
+                        <a href="#projects" class="btn-primary magnetic-btn" id="view-projects-btn">
+                            <i class="ph ph-circuit-board"></i>
+                            View Projects
+                        </a>
+                        <a href="assets/Mervin_Resume.pdf" download class="btn-secondary magnetic-btn"
+                            id="download-resume-btn">
+                            <i class="ph ph-download-simple"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-stats reveal">
+                        <div class="hero-stat">
+                            <span class="stat-val" data-target="8">0</span>
+                            <span class="stat-lbl">Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-val" data-target="7">0</span>
+                            <span class="stat-lbl">Certifications</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-val" data-target="4">0</span>
+                            <span class="stat-lbl">Years Study</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right reveal">
+                    <!-- ID Card Rope Hanging Animation -->
+                    <div class="id-card-rig">
+                        <!-- Rope attachment point -->
+                        <div class="rope-anchor">
+                            <div class="rope-nail"></div>
+                            <div class="rope-string"></div>
+                            <div class="rope-knot"></div>
+                        </div>
+                        <!-- The ID Card -->
+                        <div class="id-card" id="idCard">
+                            <!-- Card Header with lanyard hole -->
+                            <div class="id-card-top">
+                                <div class="id-card-hole"></div>
+                                <div class="id-card-logo">
+                                    <span class="logo-bracket">&lt;</span>MR<span class="logo-bracket">/&gt;</span>
+                                </div>
+                                <span class="id-card-type">ENGINEER ID</span>
+                            </div>
+                            <!-- Card Body -->
+                            <div class="id-card-body">
+                                <!-- Profile Photo -->
+                                <div class="id-photo-frame">
+                                    <img src="assets/profile_real.png" alt="Mervin R" class="id-photo"
+                                        onerror="this.style.display='none'">
+                                </div>
+                                <!-- Info -->
+                                <div class="id-info">
+                                    <h3 class="id-name">Mervin R</h3>
+                                    <p class="id-role">ECE Engineer</p>
+                                    <div class="id-divider"></div>
+                                    <div class="id-tags">
+                                        <span><i class="ph ph-cpu"></i> Electronics</span>
+                                        <span><i class="ph ph-cpu"></i> VLSI</span>
+                                        <span><i class="ph ph-circuit-board"></i> PCB</span>
+                                    </div>
+                                </div>
+                                <!-- Gold strip at bottom -->
+                                <div class="id-barcode">
+                                    <div class="id-barcode-lines"></div>
+                                    <span class="id-status">● AVAILABLE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT SECTION ============ -->
+        <section id="about" class="section about-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 01. About</p>
+                    <h2 class="section-title">About <span class="accent">Me</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p class="about-intro">
+                            I'm a passionate <strong>Electronics and Communication Engineering</strong> student in my
+                            final year,
+                            with a focused aspiration to excel in the field of
+                            <span class="glow-keyword" data-keyword="Electronics">Core Electronics &amp;
+                                Communications</span>.
+                        </p>
+                        <p class="about-body">
+                            My academic journey has equipped me with deep knowledge in
+                            <span class="glow-keyword" data-keyword="Embedded Systems">Embedded Systems</span>,
+                            <span class="glow-keyword" data-keyword="Digital Electronics">Digital Electronics</span>,
+                            and <span class="glow-keyword" data-keyword="Signal Processing">Signal Processing</span>.
+                            I approach engineering problems with analytical precision and a hardware-first mindset.
+                        </p>
+                        <p class="about-body">
+                            Beyond core electronics, I specialize in <span class="glow-keyword"
+                                data-keyword="PCB Design">PCB Design</span> and fabrication.
+                            I bring schematics to life by creating robust, multi-layer circuit boards tailored for
+                            high-performance applications.
+                        </p>
+                        <div class="about-objective">
+                            <div class="obj-icon"><i class="ph ph-target"></i></div>
+                            <div>
+                                <strong>Career Objective</strong>
+                                <p>To secure a position as an Electronics Engineer where I can apply my knowledge of
+                                    digital systems, embedded circuits, and communication networks to solve complex
+                                    engineering challenges.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-cards reveal">
+                        <div class="about-info-card glass-card">
+                            <i class="ph ph-graduation-cap"></i>
+                            <h4>Education</h4>
+                            <p>B.E. Electronics &amp; Communication Engineering<br><span class="muted">Expected
+                                    2026</span></p>
+                        </div>
+                        <div class="about-info-card glass-card">
+                            <i class="ph ph-certificate"></i>
+                            <h4>Internship</h4>
+                            <p>PCB Design &amp; Fabrication<br><span class="muted">Enthu Technology Solutions</span></p>
+                        </div>
+                        <div class="about-info-card glass-card">
+                            <i class="ph ph-map-pin"></i>
+                            <h4>Location</h4>
+                            <p>India<br><span class="muted">Open to Relocation</span></p>
+                        </div>
+                        <div class="about-info-card glass-card">
+                            <i class="ph ph-briefcase"></i>
+                            <h4>Status</h4>
+                            <p>Seeking Opportunities<br><span class="muted">Core Electronics Role</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS SECTION ============ -->
+        <section id="skills" class="section skills-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 02. Skills</p>
+                    <h2 class="section-title">Technical <span class="accent">Arsenal</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="skills-top reveal">
+                    <div class="skill-chip-card glass-card" data-level="90">
+                        <div class="skill-chip-icon"><i class="ph ph-cpu"></i></div>
+                        <h4 class="glow-keyword" data-keyword="VLSI Design">VLSI Design</h4>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 80 80">
+                                <circle class="ring-bg" cx="40" cy="40" r="32" />
+                                <circle class="ring-fill" cx="40" cy="40" r="32" data-pct="90" />
+                            </svg>
+                            <span class="ring-pct">90%</span>
+                        </div>
+                        <p class="skill-desc">RTL Design &amp; Simulation</p>
+                    </div>
+                    <div class="skill-chip-card glass-card" data-level="85">
+                        <div class="skill-chip-icon"><i class="ph ph-broadcast"></i></div>
+                        <h4 class="glow-keyword" data-keyword="Communication">Communication Systems</h4>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 80 80">
+                                <circle class="ring-bg" cx="40" cy="40" r="32" />
+                                <circle class="ring-fill" cx="40" cy="40" r="32" data-pct="85" />
+                            </svg>
+                            <span class="ring-pct">85%</span>
+                        </div>
+                        <p class="skill-desc">Analog &amp; Digital Comm</p>
+                    </div>
+
+                    <div class="skill-chip-card glass-card" data-level="88">
+                        <div class="skill-chip-icon"><i class="ph ph-activity"></i></div>
+                        <h4 class="glow-keyword" data-keyword="Digital Electronics">Digital Electronics</h4>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 80 80">
+                                <circle class="ring-bg" cx="40" cy="40" r="32" />
+                                <circle class="ring-fill" cx="40" cy="40" r="32" data-pct="88" />
+                            </svg>
+                            <span class="ring-pct">88%</span>
+                        </div>
+                        <p class="skill-desc">Logic Design &amp; Analysis</p>
+                    </div>
+                    <div class="skill-chip-card glass-card" data-level="78">
+                        <div class="skill-chip-icon"><i class="ph ph-cpu"></i></div>
+                        <h4 class="glow-keyword" data-keyword="PCB Design">PCB Design</h4>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 80 80">
+                                <circle class="ring-bg" cx="40" cy="40" r="32" />
+                                <circle class="ring-fill" cx="40" cy="40" r="32" data-pct="78" />
+                            </svg>
+                            <span class="ring-pct">78%</span>
+                        </div>
+                        <p class="skill-desc">Circuit &amp; Board Layout</p>
+                    </div>
+                </div>
+
+                <div class="skills-categories reveal">
+                    <!-- Embedded & Hardware -->
+                    <div class="skill-cat glass-card">
+                        <div class="cat-header">
+                            <i class="ph ph-microchip"></i>
+                            <h3>Embedded &amp; Hardware</h3>
+                        </div>
+                        <ul class="skill-bar-list">
+                            <li>
+                                <div class="sb-meta">
+                                    <span>Embedded and IoT System</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:85%"></div>
+                                </div>
+                            </li>
+
+                            <li>
+                                <div class="sb-meta">
+                                    <span>PCB Design</span>
+                                    <span>78%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:78%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="sb-meta">
+                                    <span>Circuit Design &amp; Analysis</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:82%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="sb-meta">
+                                    <span>VLSI Design</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:90%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Software & Tools -->
+                    <div class="skill-cat glass-card">
+                        <div class="cat-header">
+                            <i class="ph ph-terminal"></i>
+                            <h3>Software &amp; Tools</h3>
+                        </div>
+                        <ul class="skill-bar-list">
+
+                            <li>
+                                <div class="sb-meta">
+                                    <span>Python</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="sb-meta">
+                                    <span>Graphic Design</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:85%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="sb-meta">
+                                    <span>UI/UX Design</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="sb-meta">
+                                    <span>Java</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="--w:80%"></div>
+                                </div>
+                            </li>
+
+
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tools Row -->
+                <div class="tools-row reveal">
+                    <span class="tool-tag"><i class="ph ph-cpu"></i> Vivado</span>
+                    <span class="tool-tag"><i class="ph ph-code-block"></i> ModelSim</span>
+                    <span class="tool-tag"><i class="ph ph-circuit-board"></i> KiCad</span>
+                    <span class="tool-tag"><i class="ph ph-flask"></i> LTSpice</span>
+                    <span class="tool-tag"><i class="ph ph-broadcast"></i> Proteus</span>
+                    <span class="tool-tag"><i class="ph ph-code"></i> VS Code</span>
+                    <span class="tool-tag"><i class="ph ph-git-branch"></i> Git / GitHub</span>
+                    <span class="tool-tag"><i class="ph ph-chart-line"></i> MATLAB</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROJECTS SECTION ============ -->
+        <section id="projects" class="section projects-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 03. Projects</p>
+                    <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrap">
+                            <img src="assets/project1.png" alt="IoT LPG Gas Leakage Detection"
+                                onerror="this.style.display='none'">
+                            <div class="project-img-placeholder">
+                                <svg viewBox="0 0 200 140" class="proj-svg">
+                                    <rect width="200" height="140" fill="none" />
+                                    <g stroke="#00d4ff" stroke-width="1" opacity="0.4">
+                                        <line x1="20" y1="20" x2="60" y2="20" />
+                                        <line x1="60" y1="20" x2="60" y2="50" />
+                                        <line x1="60" y1="50" x2="100" y2="50" />
+                                        <line x1="100" y1="50" x2="100" y2="80" />
+                                        <line x1="100" y1="80" x2="150" y2="80" />
+                                        <line x1="150" y1="80" x2="150" y2="40" />
+                                        <line x1="150" y1="40" x2="180" y2="40" />
+                                        <circle cx="60" cy="20" r="4" fill="#00d4ff" />
+                                        <circle cx="100" cy="50" r="4" fill="#0066ff" />
+                                        <circle cx="150" cy="80" r="4" fill="#00d4ff" />
+                                    </g>
+                                    <rect x="80" y="60" width="40" height="30" rx="3" stroke="#00d4ff"
+                                        fill="rgba(0,212,255,0.05)" stroke-width="1.5" />
+                                    <text x="100" y="80" text-anchor="middle" fill="#00d4ff" font-size="8"
+                                        font-family="monospace">ESP32</text>
+                                    <text x="100" y="110" text-anchor="middle" fill="#0066ff" font-size="9"
+                                        font-family="monospace">LPG DETECTOR</text>
+                                </svg>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="overlay-tags">
+                                    <span class="glow-keyword" data-keyword="IoT">IoT</span>
+                                    <span class="glow-keyword" data-keyword="ESP32">ESP32</span>
+                                    <span>MQ-6 Sensor</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">IoT</span>
+                                <span class="tag">ESP32</span>
+                                <span class="tag">Embedded C</span>
+                            </div>
+                            <h3>IoT-Based LPG Gas Leakage Detection System</h3>
+                            <p>Real-time LPG gas monitoring system using ESP32 and MQ-6 sensor with cloud dashboard,
+                                SMS/buzzer alerts, and automated valve control for home safety.</p>
+                            <div class="project-tech-row">
+                                <i class="ph ph-cpu"></i> ESP32 &nbsp;·&nbsp;
+                                <i class="ph ph-cloud"></i> MQTT &nbsp;·&nbsp;
+                                <i class="ph ph-bell-ringing"></i> Alert System
+                            </div>
+                            <a href="#" class="btn-primary small magnetic-btn">
+                                <i class="ph ph-arrow-square-out"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrap">
+                            <img src="assets/project2.png" alt="Automated LPG Safety System"
+                                onerror="this.style.display='none'">
+                            <div class="project-img-placeholder">
+                                <svg viewBox="0 0 200 140" class="proj-svg">
+                                    <rect width="200" height="140" fill="none" />
+                                    <g stroke="#0066ff" stroke-width="1" opacity="0.4">
+                                        <line x1="30" y1="70" x2="80" y2="70" />
+                                        <line x1="80" y1="70" x2="80" y2="30" />
+                                        <line x1="80" y1="30" x2="120" y2="30" />
+                                        <line x1="120" y1="30" x2="120" y2="70" />
+                                        <line x1="120" y1="70" x2="170" y2="70" />
+                                        <circle cx="80" cy="70" r="4" fill="#0066ff" />
+                                        <circle cx="120" cy="30" r="4" fill="#00d4ff" />
+                                        <circle cx="120" cy="70" r="4" fill="#0066ff" />
+                                    </g>
+                                    <rect x="50" y="80" width="100" height="30" rx="3" stroke="#0066ff"
+                                        fill="rgba(0,102,255,0.05)" stroke-width="1.5" />
+                                    <text x="100" y="100" text-anchor="middle" fill="#0066ff" font-size="8"
+                                        font-family="monospace">AUTO VALVE</text>
+                                    <text x="100" y="120" text-anchor="middle" fill="#00d4ff" font-size="9"
+                                        font-family="monospace">SAFETY SYSTEM</text>
+                                </svg>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="overlay-tags">
+                                    <span>Automation</span>
+                                    <span class="glow-keyword" data-keyword="ESP32">ESP32</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">Automation</span>
+                                <span class="tag">ESP32</span>
+                                <span class="tag">Safety</span>
+                            </div>
+                            <h3>Automated LPG Safety Monitoring System</h3>
+                            <p>Advanced safety system with ESP32 for automated solenoid valve shutoff, multi-level alert
+                                thresholds, and remote monitoring via mobile application.</p>
+                            <div class="project-tech-row">
+                                <i class="ph ph-cpu"></i> ESP32 &nbsp;·&nbsp;
+                                <i class="ph ph-shield-check"></i> Auto Shutoff &nbsp;·&nbsp;
+                                <i class="ph ph-wifi-high"></i> WiFi
+                            </div>
+                            <a href="#" class="btn-primary small magnetic-btn">
+                                <i class="ph ph-arrow-square-out"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrap">
+                            <img src="assets/project3.png" alt="Signal Health Monitoring"
+                                onerror="this.style.display='none'">
+                            <div class="project-img-placeholder">
+                                <svg viewBox="0 0 200 140" class="proj-svg">
+                                    <rect width="200" height="140" fill="none" />
+                                    <polyline
+                                        points="20,70 40,70 50,40 60,100 75,50 90,90 105,30 120,80 140,70 160,70 180,70"
+                                        stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.8" />
+                                    <circle cx="105" cy="30" r="3" fill="#00d4ff" />
+                                    <text x="100" y="120" text-anchor="middle" fill="#00d4ff" font-size="9"
+                                        font-family="monospace">SIGNAL ANALYSIS</text>
+                                </svg>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="overlay-tags">
+                                    <span class="glow-keyword" data-keyword="Signal Processing">Signal Processing</span>
+                                    <span>Python</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">Signal Processing</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">MATLAB</span>
+                            </div>
+                            <h3>Signal Health Monitoring Framework</h3>
+                            <p>Explainable AI framework for real-time signal anomaly detection. Uses FFT analysis and
+                                machine learning to identify irregular waveform patterns.</p>
+                            <div class="project-tech-row">
+                                <i class="ph ph-chart-line-up"></i> FFT &nbsp;·&nbsp;
+                                <i class="ph ph-brain"></i> ML &nbsp;·&nbsp;
+                                <i class="ph ph-code"></i> Python
+                            </div>
+                            <a href="#" class="btn-primary small magnetic-btn">
+                                <i class="ph ph-arrow-square-out"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrap">
+                            <img src="assets/project4.png" alt="FPGA Digital Design"
+                                onerror="this.style.display='none'">
+                            <div class="project-img-placeholder">
+                                <svg viewBox="0 0 200 140" class="proj-svg">
+                                    <rect width="200" height="140" fill="none" />
+                                    <rect x="60" y="30" width="80" height="70" rx="4" stroke="#0066ff"
+                                        fill="rgba(0,102,255,0.05)" stroke-width="1.5" />
+                                    <line x1="20" y1="50" x2="60" y2="50" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <line x1="20" y1="65" x2="60" y2="65" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <line x1="20" y1="80" x2="60" y2="80" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <line x1="140" y1="50" x2="180" y2="50" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <line x1="140" y1="65" x2="180" y2="65" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <line x1="140" y1="80" x2="180" y2="80" stroke="#00d4ff" stroke-width="1"
+                                        opacity="0.6" />
+                                    <text x="100" y="68" text-anchor="middle" fill="#0066ff" font-size="9"
+                                        font-family="monospace">FPGA</text>
+                                    <text x="100" y="82" text-anchor="middle" fill="#00d4ff" font-size="7"
+                                        font-family="monospace">RTL DESIGN</text>
+                                    <text x="100" y="120" text-anchor="middle" fill="#0066ff" font-size="9"
+                                        font-family="monospace">DIGITAL LOGIC</text>
+                                </svg>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="overlay-tags">
+                                    <span class="glow-keyword" data-keyword="FPGA">FPGA</span>
+                                    <span class="glow-keyword" data-keyword="VLSI Design">VLSI Design</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">FPGA</span>
+                                <span class="tag">VLSI Design</span>
+                                <span class="tag">RTL</span>
+                            </div>
+                            <h3>FPGA-Based Digital Logic Design</h3>
+                            <p>Implementation of digital circuits using VLSI Design techniques on FPGA boards. Covers
+                                ALU design, finite state machines, and timing analysis using simulation tools.</p>
+                            <div class="project-tech-row">
+                                <i class="ph ph-cpu"></i> VLSI &nbsp;·&nbsp;
+                                <i class="ph ph-lightning"></i> FPGA &nbsp;·&nbsp;
+                                <i class="ph ph-clock"></i> Timing Analysis
+                            </div>
+                            <a href="#" class="btn-primary small magnetic-btn">
+                                <i class="ph ph-arrow-square-out"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ EDUCATION SECTION ============ -->
+        <section id="education" class="section education-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 04. Education</p>
+                    <h2 class="section-title">Academic <span class="accent">Journey</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="education-grid">
+                    <div class="edu-timeline">
+                        <div class="timeline-track"></div>
+
+                        <div class="timeline-node reveal">
+                            <div class="node-dot active-dot"></div>
+                            <div class="node-card glass-card">
+                                <div class="node-header">
+                                    <div class="node-icon"><i class="ph ph-graduation-cap"></i></div>
+                                    <div>
+                                        <h3>B.E. Electronics &amp; Communication Engineering</h3>
+                                        <span class="node-tag">Degree · Expected 2026</span>
+                                    </div>
+                                </div>
+                                <p>Specializing in Digital Systems, Embedded Electronics, Wireless Communications, and
+                                    Signal Processing. Active participant in technical workshops and IoT lab projects.
+                                </p>
+                                <div class="node-chips">
+                                    <span class="glow-keyword" data-keyword="Networking">Networking</span>
+                                    <span class="glow-keyword" data-keyword="Digital Electronics">Digital
+                                        Electronics</span>
+                                    <span class="glow-keyword" data-keyword="Signal Processing">Signal Processing</span>
+                                    <span>Wireless Comm.</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="timeline-node reveal">
+                            <div class="node-dot"></div>
+                            <div class="node-card glass-card">
+                                <div class="node-header">
+                                    <div class="node-icon"><i class="ph ph-factory"></i></div>
+                                    <div>
+                                        <h3>PCB Design &amp; Fabrication Internship</h3>
+                                        <span class="node-tag">Internship · Jun 2025 – Jul 2025</span>
+                                    </div>
+                                </div>
+                                <p>3-week intensive industrial training at Enthu Technology Solutions India Pvt Ltd.
+                                    Worked on professional-grade PCB layout, Gerber file generation, and hardware
+                                    testing.</p>
+                                <div class="node-chips">
+                                    <span>PCB Layout</span>
+                                    <span>KiCad</span>
+                                    <span>Gerber Files</span>
+                                    <span>Hardware Testing</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-node reveal">
+                            <div class="node-dot"></div>
+                            <div class="node-card glass-card">
+                                <div class="node-header">
+                                    <div class="node-icon"><i class="ph ph-book-open"></i></div>
+                                    <div>
+                                        <h3>Higher Secondary Education (12th)</h3>
+                                        <span class="node-tag">HSC · 2022</span>
+                                    </div>
+                                </div>
+                                <p>Physics, Chemistry, Mathematics, and Computer Science stream. Strong foundation in
+                                    analytical thinking and mathematical reasoning that drives engineering
+                                    problem-solving.</p>
+                                <div class="node-chips">
+                                    <span>PCM</span>
+                                    <span>Computer Science</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-courses reveal">
+                        <div class="courses-card glass-card">
+                            <h3><i class="ph ph-books"></i> Relevant Coursework</h3>
+                            <ul class="course-list">
+                                <li><i class="ph ph-check-circle"></i> Computer Networks</li>
+                                <li><i class="ph ph-check-circle"></i> Digital Systems Design (VLSI)</li>
+                                <li><i class="ph ph-check-circle"></i> Analog &amp; Digital Electronics</li>
+                                <li><i class="ph ph-check-circle"></i> Microprocessors &amp; Microcontrollers</li>
+                                <li><i class="ph ph-check-circle"></i> Signal &amp; Systems</li>
+                                <li><i class="ph ph-check-circle"></i> Communication Systems</li>
+                                <li><i class="ph ph-check-circle"></i> Embedded System Design</li>
+                                <li><i class="ph ph-check-circle"></i> Electromagnetic Theory</li>
+                                <li><i class="ph ph-check-circle"></i> Digital Signal Processing</li>
+                                <li><i class="ph ph-check-circle"></i> IoT &amp; Wireless Networks</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CERTIFICATIONS SECTION ============ -->
+        <section id="certifications" class="section certs-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 05. Certifications</p>
+                    <h2 class="section-title">Credentials &amp; <span class="accent">Achievements</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="certs-grid">
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-seal-check"></i></div>
+                        <div class="cert-body">
+                            <h4>ISRO Project Explanation - WSW</h4>
+                            <p class="cert-issuer">ISRO - SDSC SHAR</p>
+                            <p class="cert-desc">Participated in the project explanation competition during World Space
+                                Week 2025 at Satish Dhawan Space Centre.</p>
+                            <span class="cert-year">2025</span>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/isro_certificate.jpg" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-seal-check"></i></div>
+                        <div class="cert-body">
+                            <h4>VLSI Internship Program</h4>
+                            <p class="cert-issuer">EDU TANTR</p>
+                            <p class="cert-desc">Actively participated in assigned tasks and gained practical exposure
+                                to professional VLSI work settings.</p>
+                            <span class="cert-year">2025</span>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/vlsi_internship_certificate.png" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-seal-check"></i></div>
+                        <div class="cert-body">
+                            <h4>PCB Design &amp; Fabrication</h4>
+                            <p class="cert-issuer">Enthu Technology Solutions</p>
+                            <p class="cert-desc">Industrial internship certification in professional PCB design and
+                                production.</p>
+                            <span class="cert-year">2025</span>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/pcb_certificate.jpeg" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-seal-check"></i></div>
+                        <div class="cert-body">
+                            <h4>Ignite Bootcamp - Venture Idea Development</h4>
+                            <p class="cert-issuer">Wadhwani Foundation</p>
+                            <p class="cert-desc">Gained essential skills in ideation, prototyping, business modeling,
+                                and financial planning.</p>
+                            <span class="cert-year">2026</span>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/ignite_bootcamp_certificate.png" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-seal-check"></i></div>
+                        <div class="cert-body">
+                            <h4>Embedded System Developer Virtual Internship</h4>
+                            <p class="cert-issuer">Microchip / EduSkills</p>
+                            <p class="cert-desc">Completed a 10-week virtual internship program on embedded systems
+                                supported by Microchip.</p>
+                            <span class="cert-year">2025</span>
+                            <div style="margin-top: 15px;">
+                                <a href="ems/WhatsApp%20Image%202026-06-19%20at%203.04.03%20PM.jpeg" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <div class="cert-icon"><i class="ph ph-trophy"></i></div>
+                        <div class="cert-body">
+                            <h4>BIT V-PRAYUKTI' 25 - Product Expo</h4>
+                            <p class="cert-issuer">Bannari Amman Institute of Technology</p>
+                            <p class="cert-desc">Participated in the Product Expo at the National level event BIT
+                                V-PRAYUKTI' 25 organized by the Department of ECE & BME.</p>
+                            <span class="cert-year">2025</span>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/prayukti_certificate.png" target="_blank"
+                                    style="display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 6px 12px; border-radius: 4px; transition: all 0.3s ease;"
+                                    onmouseover="this.style.background='rgba(0, 212, 255, 0.1)'"
+                                    onmouseout="this.style.background='transparent'">
+                                    <i class="ph ph-arrow-square-out"></i> View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT SECTION ============ -->
+        <section id="contact" class="section contact-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <p class="section-tag">// 06. Contact</p>
+                    <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+                    <div class="title-line"></div>
+                    <p class="section-sub">Open to semiconductor internships, VLSI roles, and collaborative engineering
+                        projects.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-left reveal">
+                        <div class="contact-card glass-card">
+                            <h3>Let's Connect</h3>
+                            <p>Whether you're from a semiconductor company, a fellow engineer, or a recruiter — I'd love
+                                to hear from you.</p>
+
+                            <div class="contact-items">
+                                <a href="mailto:rmervin2005nkl@gmail.com" class="contact-item">
+                                    <div class="ci-icon"><i class="ph ph-envelope"></i></div>
+                                    <div>
+                                        <span class="ci-label">Email</span>
+                                        <span class="ci-val">rmervin2005nkl@gmail.com</span>
+                                    </div>
+                                </a>
+                                <a href="tel:7598214636" class="contact-item">
+                                    <div class="ci-icon"><i class="ph ph-phone"></i></div>
+                                    <div>
+                                        <span class="ci-label">Phone</span>
+                                        <span class="ci-val">+91 75982 14636</span>
+                                    </div>
+                                </a>
+                                <a href="https://www.linkedin.com/in/mervin-r-121091301?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                    target="_blank" rel="noopener" class="contact-item">
+                                    <div class="ci-icon"><i class="ph ph-linkedin-logo"></i></div>
+                                    <div>
+                                        <span class="ci-label">LinkedIn</span>
+                                        <span class="ci-val">mervin-r-121091301</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="contact-item">
+                                    <div class="ci-icon"><i class="ph ph-github-logo"></i></div>
+                                    <div>
+                                        <span class="ci-label">GitHub</span>
+                                        <span class="ci-val">github.com/mervinr</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="target-companies">
+                                <p class="tc-label">Target Companies</p>
+                                <div class="tc-row">
+                                    <span class="tc-chip">Intel</span>
+                                    <span class="tc-chip">Texas Instruments</span>
+                                    <span class="tc-chip">Qualcomm</span>
+                                    <span class="tc-chip">NVIDIA</span>
+                                    <span class="tc-chip">Samsung</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-right reveal">
+                        <form action="https://formsubmit.co/rmervin2005nkl@gmail.com" method="POST"
+                            class="contact-form glass-card" id="contactForm">
+                            <input type="hidden" name="_captcha" value="false">
+                            <h3>Send a Message</h3>
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required
+                                        autocomplete="name">
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="john@company.com" required
+                                        autocomplete="email">
+                                </div>
+                            </div>
+                            <div class="form-field">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject"
+                                    placeholder="VLSI Role Opportunity / Collaboration" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5"
+                                    placeholder="Tell me about the opportunity or project..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary magnetic-btn full-width" id="submitBtn">
+                                <i class="ph ph-paper-plane-tilt"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <span class="logo-bracket">&lt;</span>MR<span class="logo-bracket">/&gt;</span>
+            </div>
+            <p class="footer-copy">&copy; <span id="year"></span> Mervin R. Crafted with precision for semiconductor
+                futures.</p>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/mervin-r-121091301?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <i class="ph ph-linkedin-logo"></i>
+                </a>
+                <a href="#" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                <a href="mailto:rmervin2005nkl@gmail.com" aria-label="Email"><i class="ph ph-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Page Transition Overlay -->
+    <div id="page-transition" class="pt-overlay">
+        <div class="pt-bar pt-bar-1"></div>
+        <div class="pt-bar pt-bar-2"></div>
+        <div class="pt-bar pt-bar-3"></div>
+        <div class="pt-signal"></div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
